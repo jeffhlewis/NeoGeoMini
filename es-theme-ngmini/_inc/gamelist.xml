@@ -1,0 +1,132 @@
+<!-- Gamelist views: basic (list only) and detailed/video (list + metadata) -->
+<theme>
+  <formatVersion>7</formatVersion>
+
+  <!-- ============ Shared across all gamelist views ============ -->
+  <view name="basic, detailed, video">
+    <image name="background">
+      <path>${bgGamelist}</path>
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <zIndex>0</zIndex>
+    </image>
+
+    <!-- System title (top-left) -->
+    <text name="ngmini_header" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.035 0.06</pos>
+      <origin>0 0.5</origin>
+      <size>0.6 0.06</size>
+      <color>${colorAccent2}</color>
+      <fontSize>0.045</fontSize>
+      <forceUppercase>true</forceUppercase>
+      <zIndex>10</zIndex>
+    </text>
+
+    <!-- Theme wordmark (top-right) -->
+    <image name="ngmini_wordmark" extra="true">
+      <path>./assets/art/wordmark.svg</path>
+      <pos>0.965 0.065</pos>
+      <origin>1 0.5</origin>
+      <maxSize>0.20 0.10</maxSize>
+      <zIndex>10</zIndex>
+    </image>
+
+    <!-- Game list -->
+    <textlist name="gamelist">
+      <selectorImagePath>./assets/art/selector.svg</selectorImagePath>
+      <selectorHeight>0.062</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <primaryColor>${colorText}</primaryColor>
+      <secondaryColor>${colorSecondaryText}</secondaryColor>
+      <selectedColor>${colorSelectedText}</selectedColor>
+      <fontSize>0.042</fontSize>
+      <alignment>left</alignment>
+      <horizontalMargin>0.02</horizontalMargin>
+      <zIndex>20</zIndex>
+    </textlist>
+
+    <helpsystem name="help">
+      <pos>0.035 0.955</pos>
+      <origin>0 1</origin>
+      <textColor>${colorTextDim}</textColor>
+      <iconColor>${colorAccent}</iconColor>
+    </helpsystem>
+  </view>
+
+  <!-- ============ Basic view: full-width list ============ -->
+  <view name="basic">
+    <textlist name="gamelist">
+      <pos>0.035 0.16</pos>
+      <size>0.93 0.74</size>
+    </textlist>
+  </view>
+
+  <!-- ============ Detailed / video: list + metadata panel ============ -->
+  <view name="detailed, video">
+    <textlist name="gamelist">
+      <pos>0.035 0.16</pos>
+      <size>0.44 0.74</size>
+    </textlist>
+
+    <!-- Marquee logo at top of the right panel -->
+    <image name="md_marquee">
+      <pos>0.52 0.14</pos>
+      <origin>0 0.5</origin>
+      <maxSize>0.30 0.09</maxSize>
+      <zIndex>35</zIndex>
+    </image>
+
+    <!-- Boxart / screenshot -->
+    <image name="md_image">
+      <pos>0.52 0.19</pos>
+      <origin>0 0</origin>
+      <maxSize>0.44 0.32</maxSize>
+      <zIndex>30</zIndex>
+    </image>
+
+    <!-- Metadata labels (left column of the info block) -->
+    <text name="md_lbl_releasedate"><pos>0.52 0.545</pos><size>0.15 0.04</size><color>${colorAccent}</color><fontSize>0.022</fontSize><forceUppercase>true</forceUppercase><zIndex>40</zIndex></text>
+    <text name="md_lbl_genre"><pos>0.52 0.585</pos><size>0.15 0.04</size><color>${colorAccent}</color><fontSize>0.022</fontSize><forceUppercase>true</forceUppercase><zIndex>40</zIndex></text>
+    <text name="md_lbl_players"><pos>0.52 0.625</pos><size>0.15 0.04</size><color>${colorAccent}</color><fontSize>0.022</fontSize><forceUppercase>true</forceUppercase><zIndex>40</zIndex></text>
+    <text name="md_lbl_developer"><pos>0.52 0.665</pos><size>0.15 0.04</size><color>${colorAccent}</color><fontSize>0.022</fontSize><forceUppercase>true</forceUppercase><zIndex>40</zIndex></text>
+    <text name="md_lbl_rating"><pos>0.52 0.705</pos><size>0.15 0.04</size><color>${colorAccent}</color><fontSize>0.022</fontSize><forceUppercase>true</forceUppercase><zIndex>40</zIndex></text>
+
+    <!-- Metadata values (right column of the info block) -->
+    <datetime name="md_releasedate"><pos>0.69 0.545</pos><size>0.27 0.04</size><color>${colorText}</color><fontSize>0.022</fontSize><zIndex>40</zIndex></datetime>
+    <text name="md_genre"><pos>0.69 0.585</pos><size>0.27 0.04</size><color>${colorText}</color><fontSize>0.022</fontSize><zIndex>40</zIndex></text>
+    <text name="md_players"><pos>0.69 0.625</pos><size>0.27 0.04</size><color>${colorText}</color><fontSize>0.022</fontSize><zIndex>40</zIndex></text>
+    <text name="md_developer"><pos>0.69 0.665</pos><size>0.27 0.04</size><color>${colorText}</color><fontSize>0.022</fontSize><zIndex>40</zIndex></text>
+    <rating name="md_rating">
+      <pos>0.69 0.705</pos>
+      <origin>0 0.5</origin>
+      <size>0.14 0.028</size>
+      <filledPath>./assets/art/star_filled.svg</filledPath>
+      <unfilledPath>./assets/art/star_unfilled.svg</unfilledPath>
+      <color>${colorAccent2}</color>
+      <zIndex>40</zIndex>
+    </rating>
+
+    <!-- Description -->
+    <text name="md_description">
+      <pos>0.52 0.755</pos>
+      <size>0.44 0.185</size>
+      <color>${colorTextDim}</color>
+      <fontSize>0.024</fontSize>
+      <lineSpacing>1.3</lineSpacing>
+      <zIndex>40</zIndex>
+    </text>
+  </view>
+
+  <!-- ============ Video view only: add the preview video ============ -->
+  <view name="video">
+    <video name="md_video">
+      <pos>0.52 0.19</pos>
+      <origin>0 0</origin>
+      <maxSize>0.44 0.32</maxSize>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <zIndex>31</zIndex>
+    </video>
+  </view>
+</theme>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  es-theme-ngmini  -  Neo Geo MVS Mini theme for Batocera EmulationStation
+  A dark arcade-marquee look (SNK red + marquee gold on black).
+  Root file: defines defaults, the user-selectable colorset, and includes the views.
+-->
+<theme defaultView="detailed">
+  <formatVersion>7</formatVersion>
+
+  <!-- Fallback variable values (the default colorset below overrides these). -->
+  <variables>
+    <colorAccent>e60012</colorAccent>
+    <colorAccent2>f5c518</colorAccent2>
+    <colorText>f5f5f7</colorText>
+    <colorTextDim>b8b4be</colorTextDim>
+    <colorSelectedText>f5c518</colorSelectedText>
+    <colorSecondaryText>d71920</colorSecondaryText>
+    <colorPanel>121014e0</colorPanel>
+    <bgSystem>./assets/art/bg-system.svg</bgSystem>
+    <bgGamelist>./assets/art/bg-gamelist.svg</bgGamelist>
+  </variables>
+
+  <!-- User-selectable colorsets: Main Menu > UI Settings > Theme Configuration.
+       The first entry is the default. Each file only redefines <variables>. -->
+  <subset name="colorset" displayName="Color scheme">
+    <include name="neored" displayName="Neo Red">./_inc/colors-neored.xml</include>
+    <include name="gold"   displayName="Gold Marquee">./_inc/colors-gold.xml</include>
+    <include name="mono"   displayName="Mono Arcade">./_inc/colors-mono.xml</include>
+  </subset>
+
+  <!-- Views -->
+  <include>./_inc/system.xml</include>
+  <include>./_inc/gamelist.xml</include>
+  <include>./_inc/menu.xml</include>
+</theme>

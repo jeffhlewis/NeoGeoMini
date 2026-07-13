@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="50%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#c98f00"/>
+    </linearGradient>
+  </defs>
+  <!-- red plate -->
+  <rect x="4" y="26" width="612" height="72" rx="6" fill="#e60012"/>
+  <rect x="4" y="26" width="612" height="72" rx="6" fill="none" stroke="#f5c518" stroke-width="3"/>
+  <text x="310" y="82" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
+        font-size="52" font-weight="900" letter-spacing="6" fill="url(#gold)"
+        stroke="#5a0008" stroke-width="1.2">NEO&#183;GEO</text>
+  <text x="310" y="128" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="26" font-weight="700" letter-spacing="14" fill="#f5f5f7">M I N I</text>
+</svg>

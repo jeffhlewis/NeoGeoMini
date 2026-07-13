@@ -1,0 +1,15 @@
+<!-- Colorset: Gold Marquee - gold-forward arcade marquee look -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <colorAccent>f5c518</colorAccent>
+    <colorAccent2>e60012</colorAccent2>
+    <colorText>fbf6e8</colorText>
+    <colorTextDim>c9bf9a</colorTextDim>
+    <colorSelectedText>ffffff</colorSelectedText>
+    <colorSecondaryText>f5c518</colorSecondaryText>
+    <colorPanel>13110be0</colorPanel>
+    <bgSystem>./assets/art/bg-system.svg</bgSystem>
+    <bgGamelist>./assets/art/bg-gamelist.svg</bgGamelist>
+  </variables>
+</theme>

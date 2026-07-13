@@ -1,0 +1,15 @@
+<!-- Colorset: Neo Red (default) - classic Neo Geo MVS red + gold on black -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <colorAccent>e60012</colorAccent>       <!-- Neo Geo red -->
+    <colorAccent2>f5c518</colorAccent2>      <!-- marquee gold -->
+    <colorText>f5f5f7</colorText>
+    <colorTextDim>b8b4be</colorTextDim>
+    <colorSelectedText>f5c518</colorSelectedText>
+    <colorSecondaryText>d71920</colorSecondaryText>
+    <colorPanel>121014e0</colorPanel>
+    <bgSystem>./assets/art/bg-system.svg</bgSystem>
+    <bgGamelist>./assets/art/bg-gamelist.svg</bgGamelist>
+  </variables>
+</theme>

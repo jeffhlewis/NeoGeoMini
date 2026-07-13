@@ -1,0 +1,88 @@
+<!-- System carousel view -->
+<theme>
+  <formatVersion>7</formatVersion>
+
+  <view name="system">
+    <!-- Background -->
+    <image name="background">
+      <path>${bgSystem}</path>
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <zIndex>0</zIndex>
+    </image>
+
+    <!-- NEO-GEO MINI wordmark -->
+    <image name="ngmini_wordmark" extra="true">
+      <path>./assets/art/wordmark.svg</path>
+      <pos>0.5 0.13</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.40 0.18</maxSize>
+      <zIndex>10</zIndex>
+    </image>
+
+    <!-- System carousel (text-based; drop SVGs in assets/logos to add art) -->
+    <carousel name="systemcarousel">
+      <type>horizontal</type>
+      <size>1 0.30</size>
+      <pos>0 0.34</pos>
+      <origin>0 0</origin>
+      <color>00000000</color>
+      <logoScale>1.30</logoScale>
+      <logoSize>0.28 0.155</logoSize>
+      <maxLogoCount>4</maxLogoCount>
+      <zIndex>40</zIndex>
+    </carousel>
+
+    <!-- OPTIONAL per-system logo art. Uncomment and drop SVG/PNG files named by
+         the system's theme key into assets/logos/ (e.g. neogeo.svg, fbneo.svg,
+         mame.svg). When enabled, the carousel shows the image and only falls back
+         to logoText for systems without a matching file.
+    <image name="logo">
+      <path>./assets/logos/${system.theme}.svg</path>
+      <path>./assets/logos/${system.theme}.png</path>
+      <default>./assets/logos/default.svg</default>
+    </image>
+    -->
+
+    <!-- Per-system logo text shown inside the carousel -->
+    <text name="logoText">
+      <text>${system.fullName}</text>
+      <color>${colorText}</color>
+      <selectedColor>${colorSelectedText}</selectedColor>
+      <fontSize>0.070</fontSize>
+      <alignment>center</alignment>
+      <forceUppercase>true</forceUppercase>
+    </text>
+
+    <!-- Current system info line (game count etc.) -->
+    <text name="systemInfo">
+      <pos>0.5 0.70</pos>
+      <origin>0.5 0.5</origin>
+      <size>0.9 0.05</size>
+      <color>${colorAccent2}</color>
+      <alignment>center</alignment>
+      <forceUppercase>true</forceUppercase>
+      <fontSize>0.032</fontSize>
+      <zIndex>50</zIndex>
+    </text>
+
+    <!-- Manufacturer / year subtitle -->
+    <text name="ngmini_subtitle" extra="true">
+      <text>${system.manufacturer}  ${system.releaseYearOrNull}</text>
+      <pos>0.5 0.76</pos>
+      <origin>0.5 0.5</origin>
+      <size>0.9 0.05</size>
+      <color>${colorTextDim}</color>
+      <alignment>center</alignment>
+      <fontSize>0.026</fontSize>
+      <zIndex>50</zIndex>
+    </text>
+
+    <helpsystem name="help">
+      <pos>0.03 0.955</pos>
+      <origin>0 1</origin>
+      <textColor>${colorTextDim}</textColor>
+      <iconColor>${colorAccent}</iconColor>
+    </helpsystem>
+  </view>
+</theme>

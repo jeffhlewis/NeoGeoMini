@@ -1,0 +1,26 @@
+<!-- ES settings menu styling -->
+<theme>
+  <formatVersion>7</formatVersion>
+
+  <view name="menu">
+    <menuBackground name="menubg">
+      <color>${colorPanel}</color>
+    </menuBackground>
+
+    <menuText name="menutitle">
+      <color>${colorAccent2}</color>
+      <forceUppercase>true</forceUppercase>
+    </menuText>
+
+    <menuText name="menutext">
+      <color>${colorText}</color>
+      <selectorColor>${colorAccent}</selectorColor>
+      <selectedColor>${colorSelectedText}</selectedColor>
+      <separatorColor>${colorAccent}</separatorColor>
+    </menuText>
+
+    <menuText name="menufooter">
+      <color>${colorTextDim}</color>
+    </menuText>
+  </view>
+</theme>

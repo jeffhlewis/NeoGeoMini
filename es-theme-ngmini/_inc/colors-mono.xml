@@ -1,0 +1,15 @@
+<!-- Colorset: Mono Arcade - high-contrast white on black with a red accent -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <colorAccent>e6e6ea</colorAccent>
+    <colorAccent2>e60012</colorAccent2>
+    <colorText>f5f5f7</colorText>
+    <colorTextDim>9a9aa2</colorTextDim>
+    <colorSelectedText>e60012</colorSelectedText>
+    <colorSecondaryText>9a9aa2</colorSecondaryText>
+    <colorPanel>0c0c0ee0</colorPanel>
+    <bgSystem>./assets/art/bg-system.svg</bgSystem>
+    <bgGamelist>./assets/art/bg-gamelist.svg</bgGamelist>
+  </variables>
+</theme>
